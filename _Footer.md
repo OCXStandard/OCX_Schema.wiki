@@ -1,0 +1,1 @@
+&copy; [OCX Consortium](https://3docx.org/legal-notice)
