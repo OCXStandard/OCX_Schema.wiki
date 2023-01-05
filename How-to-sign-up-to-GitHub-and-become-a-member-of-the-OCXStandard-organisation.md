@@ -1,5 +1,5 @@
 # Register a working draft issue
-GitHub uses issues to propose new features or register bugs in `code`. We apply the same framework to the OCX schema XSD (which in this context is the [`code`](https://github.com/OCXStandard/OCX_Schema)). To register an issue you have to be a user on GitHub. Once you have registered as a GitHub user, you must become a team member of the [OCXStandard organisation]() before you can register an issue.
+GitHub uses issues to propose new features or register bugs in `code`. We apply the same framework to the OCX schema XSD (which in this context is the [`code`](https://github.com/OCXStandard/OCX_Schema)). To register an issue you have to be a user on GitHub. Once you have registered as a GitHub user, you must become a team member of the [OCXStandard organisation](https://github.com/OCXStandard) on GitHub before you can register an issue.
 ## Become a GitHub user
 You become a GitHub user by registering your e-mail and user information [here](https://github.com/signup)
 ## Become a team member of the OCXStandard organisation
