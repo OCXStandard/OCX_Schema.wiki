@@ -5,12 +5,18 @@ GitHub uses issues to propose new features or register bugs in `code`. We apply 
 ## Register a new issue
 Issues are easily created from the [OCX Schema - Working Draft **Projects**](https://github.com/orgs/OCXStandard/projects/1) board.
 
-The project has two views, a List View and a Board View.
+The project has two views, a List View and a Board View. An Issue can be registered in both views.
 ### List view
 ![image](https://github.com/OCXStandard/.github/blob/main/Project_list_view.png)
+
 Click the + sign and start writing to create a draft Issue:
 
 <img align="left" src="https://github.com/OCXStandard/.github/blob/main/Project_add_issue.png">
+
+This will create a draft issue. Alternatively, an Issue can be added directly from the repository. This is [an example of how an Issue can be documented/described](https://github.com/orgs/OCXStandard/projects/1/views/2?pane=item&itemId=14588757).
+
+<br><br><br><br><br>
+
 
 ## Board View
 ![image](https://github.com/OCXStandard/.github/blob/main/Project_board_view.png)
