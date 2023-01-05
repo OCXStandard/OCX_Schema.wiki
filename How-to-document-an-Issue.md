@@ -14,17 +14,16 @@ Give a short description of the motivation for the issue. Is this a bug or a fea
 Reference the OCX schema entities the Issue is addressing, also valid for new features which may depend on existing entities.
 ## Illustrations
 Illustrations are more descriptive than text, include them if possible.
-```
-```
 ## XML code
 If possible, include an XSD XML snippet to illustrate a proposed solution or to identify a problem.
-'''
-'''xml
+```
 
-	<xs:element name="DistanceTolerance" type="ocx:Quantity_T">
-		<xs:annotation>
-			<xs:documentation>Absolute tolerance measure used by the exporting application when defining geometry.</xs:documentation>
-		</xs:annotation>
-	</xs:element>
+``` xsd
+
+<xs:element name="DistanceTolerance" type="ocx:Quantity_T">
+   <xs:annotation>
+	<xs:documentation>Absolute tolerance measure used by the exporting application when defining geometry.</xs:documentation>
+   </xs:annotation>
+</xs:element>
 
 ```
