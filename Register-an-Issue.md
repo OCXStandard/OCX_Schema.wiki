@@ -17,7 +17,9 @@ This will create a draft issue. Alternatively, an Issue can be added directly fr
 - See [an example of how an Issue can be documented/described](https://github.com/orgs/OCXStandard/projects/1/views/2?pane=item&itemId=14588757). 
 - See [the GitHub description](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project) for more details about adding items to a project
 
-<br><br><br>
+You can assign a Team member directly in the view in the **Assignees** column. The Issue will by default get a *Todo* status.
+
+<br>
 
 
 ## Board View
