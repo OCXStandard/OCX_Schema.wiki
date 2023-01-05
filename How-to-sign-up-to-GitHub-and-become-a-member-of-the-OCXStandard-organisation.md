@@ -3,5 +3,5 @@ GitHub uses issues to propose new features or register bugs in `code`. We apply 
 ## Become a GitHub user
 You become a GitHub user by registering your e-mail and user information [here](https://github.com/signup)
 ## Become a team member of the OCXStandard organisation
-Only the OCXStandard organisation admin can add new members to the organisation. Once you have created your GitHub account, notify the OCXStandard admin and ask to invite you as a member of the organisation. Make sure to provide your GitHub account user id.
+Only the OCXStandard organisation admin can add new members to the organisation. Once you have created your GitHub account, notify the OCXStandard admin and ask to invite you as a member of the organisation. Make sure to provide your GitHub account user id. [contact us](mailto:44396428+ocastrup@users.noreply.github.com)
 Once you have logged into your GitHub account, you can notify the OCX Schema Team maintainer and be assigned to the team
