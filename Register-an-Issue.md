@@ -9,6 +9,8 @@ The project has two views, a List View and a Board View.
 ### List view
 ![image](https://github.com/OCXStandard/.github/blob/main/Project_list_view.png)
 Click the + sign and start writing to create a draft Issue:
-![image](https://github.com/OCXStandard/.github/blob/main/Project_add_issue.png)
+
+<img align="left" width="100" height="100" src="https://github.com/OCXStandard/.github/blob/main/Project_add_issue.png">
+
 ## Board View
 ![image](https://github.com/OCXStandard/.github/blob/main/Project_board_view.png)
