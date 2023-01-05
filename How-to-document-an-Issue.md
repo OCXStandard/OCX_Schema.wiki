@@ -18,6 +18,8 @@ Illustrations are more descriptive than text, include them if possible.
 ```
 ## XML code
 If possible, include an XSD XML snippet to illustrate a proposed solution or to identify a problem.
+'''
+'''xml
 
 	<xs:element name="DistanceTolerance" type="ocx:Quantity_T">
 		<xs:annotation>
