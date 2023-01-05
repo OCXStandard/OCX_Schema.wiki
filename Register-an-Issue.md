@@ -3,7 +3,7 @@ Once you have [become a member](https://github.com/OCXStandard/OCX_Schema/wiki/B
 GitHub uses issues to propose new features or register bugs in `code`. We apply the same framework to the OCX schema XSD (which in this context is the [`code`](https://github.com/OCXStandard/OCX_Schema)).
 
 ## Register a new issue
-Issues are easily created from the [OCX Schema - Working Draft project](https://github.com/orgs/OCXStandard/projects/1) board.
+Issues are easily created from the [OCX Schema - Working Draft **Projects**](https://github.com/orgs/OCXStandard/projects/1) board.
 
 The project has two views, a List View and a Board View.
 ### List view
