@@ -5,8 +5,24 @@ The Issue is described in the [Markdown syntax](https://docs.github.com/en/get-s
 
 [This is an example]() of how an issue can be documented.
 ## Issue Template
-A Markdown template is provided to help you document issues in a standardised way. Copy the template Markdown code by clicking the copy symbol in the upper right corner of the code template below. This will copy the template code to the clipboard and you can directly paste it in the Issue edit page.
+A Markdown template is provided to help document issues in a standardised way. Copy the template Markdown by clicking the copy symbol in the upper right corner of the code template below. This will copy the template code to the clipboard and you can directly paste it into the editor.
+
 ```
-## Issue Markdown Template
+## Motivation
+Give a short description of the motivation for the issue. Is this a bug or a feature request?
+## Referenced schema entities
+Reference the OCX schema entities the Issue is addressing, also valid for new features which may depend on existing entities.
+## Illustrations
+Illustrations are more descriptive than text, include them if possible.
+```
+```
+## XML code
+If possible, include an XSD XML snippet to illustrate a proposed solution or to identify a problem.
+
+	<xs:element name="DistanceTolerance" type="ocx:Quantity_T">
+		<xs:annotation>
+			<xs:documentation>Absolute tolerance measure used by the exporting application when defining geometry.</xs:documentation>
+		</xs:annotation>
+	</xs:element>
 
 ```
