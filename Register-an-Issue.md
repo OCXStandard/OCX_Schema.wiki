@@ -7,7 +7,7 @@ Issues are easily created from the [OCX Schema - Working Draft **Projects**](htt
 
 The project has two views, a List View and a Board View. An Issue can be registered in both views.
 ### List view
-![image](https://github.com/OCXStandard/.github/blob/main/Project_list_view.png)
+![image](https://github.com/OCXStandard/.github/blob/main/Project_list_view_new.png)
 
 Click the + sign and start writing to create a draft Issue:
 
