@@ -1,4 +1,3 @@
-# Register an issue for the OCX working draft schema
 Once you have [become a member](https://github.com/OCXStandard/OCX_Schema/wiki/Become-a-member-of-the-OCXStandard-organisation) of the [OCXStandard organisation](https://github.com/OCXStandard), you are allowed to register issues.
 
 GitHub uses issues to propose new features or register bugs in `code`. We apply the same framework to the OCX schema XSD (which in this context is the [`code`](https://github.com/OCXStandard/OCX_Schema)).
