@@ -3,7 +3,7 @@ To describe the issue, click on the newly created issue in the Project [list](ht
 
 The Issue is described in the [Markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). Basic Markdown features such as Headings, Links, and Lists are easily inserted using the editor toolbars. You can switch to **Preview** to inspect the rendered result. In the right sidebar, it is possible to assign team members (Assignees). More than one member can be assigned. The Issue creator shall always be an Assignee. As the final task, convert to **Issue** in the right sidebar.
 
-[This is an example]() of how an issue can be documented.
+[This is an example](https://github.com/orgs/OCXStandard/projects/1?pane=issue&itemId=14588757) of how an issue can be documented.
 
 When the Issue has been registered, assign a Label to the issue from the sidebar:
 ![image](https://github.com/OCXStandard/.github/blob/main/sidebar.png)
