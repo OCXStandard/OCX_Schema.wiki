@@ -24,4 +24,4 @@ You can assign a Team member directly in the view in the **Assignees** column. T
 
 ## Board View
 ![image](https://github.com/OCXStandard/.github/blob/main/Project_board_view.png)
-The board view is useful to see the status of the registered issues and track progress.
+Issues can be added directly from the board view. But the board view is most useful for tracking the registered issues' status and progress.
